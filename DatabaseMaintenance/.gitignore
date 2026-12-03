@@ -1,0 +1,5 @@
+CompleteLogs/
+TempLogs/
+*.zip/
+.vs/
+*.zip
